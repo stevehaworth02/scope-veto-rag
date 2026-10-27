@@ -1,0 +1,45 @@
+{
+  "backend": "ollama",
+  "model": "qwen3.5:9b-q8_0",
+  "model_digest": "a8ee95bc3592 (Ollama id; model_info sha256 prefix 64d2769d440fa91d, recorded in every cache key)",
+  "vram_fit": "100% GPU at OLLAMA_NUM_PARALLEL=4 with num_ctx 4096: 9.0 GB resident, 11.5 of 16.3 GB used in total (Oct 23, 2026)",
+  "hf_model": "Qwen/Qwen3.5-9B",
+  "quantization": "Q8_0 (GGUF, 8-bit, about 10 GB)",
+  "runtime": "Ollama 0.40.9 on Windows 11, NVIDIA GeForce RTX 5080 16 GB",
+  "think": false,
+  "temperature": 0,
+  "top_k": 1,
+  "seed": 20261023,
+  "num_ctx": 4096,
+  "parallel": 4,
+  "server_env": {
+    "OLLAMA_NUM_PARALLEL": "4"
+  },
+  "passes": {
+    "1": {
+      "prompt": "eval/annotation_prompt.md",
+      "output": "label, narrower_side",
+      "frozen_prompt_sha256": "754023a44c581c2a7bc75c719ee7d017728297128d71dbc644b98acf3877c1fe",
+      "frozen_on": "2026-10-23",
+      "calibration_kappa": {
+        "pre_fix_pilot_text": 0.701,
+        "final_pilot_text": 0.664,
+        "rejected_v1": 0.593
+      },
+      "note": "v0 frozen by Steven; file must stay byte-identical to the recorded sha. eval/annotation_prompt_v1.md is the rejected revision 1, unused."
+    },
+    "2": {
+      "prompt": "eval/annotation_prompt_pass2.md",
+      "output": "question, answer_key",
+      "only_for": "pass-1 label == Exception"
+    }
+  },
+  "output": "JSON schema constrained (Ollama format), identical system prompt across items for prefix reuse",
+  "pinned_on": "2026-10-23",
+  "family_constraint": "Qwen family is the annotator only; the C2 extractor is Llama family, the generators are Llama 3.1 8B Instruct and Gemma 4 12B (pre-registration 4.3, 4.4)",
+  "fallback": {
+    "backend": "anthropic",
+    "model": "claude-haiku-5-5",
+    "rule": "only if local kappa < 0.6 on the pilot, and only after Steven's approval; used only if it reaches 0.6"
+  }
+}

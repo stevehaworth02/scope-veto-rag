@@ -1,0 +1,30 @@
+{
+ "seed": 20261023,
+ "dev_fraction": 0.2,
+ "n_candidates": 69334,
+ "n_dev": 13867,
+ "n_test": 55467,
+ "strata": {
+  "bobs/archived_vs_current": {
+   "n": 3000,
+   "dev": 600,
+   "test": 2400
+  },
+  "bobs/within_organization": {
+   "n": 12403,
+   "dev": 2481,
+   "test": 9922
+  },
+  "walmart/archived_vs_current": {
+   "n": 15705,
+   "dev": 3141,
+   "test": 12564
+  },
+  "walmart/within_organization": {
+   "n": 38226,
+   "dev": 7645,
+   "test": 30581
+  }
+ },
+ "rule": "seeded shuffle within each (organization, within vs archived) stratum; chunks may appear in both splits"
+}

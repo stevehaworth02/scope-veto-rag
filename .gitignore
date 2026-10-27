@@ -1,0 +1,41 @@
+# Downloaded source documents (page copies and PDFs). Manifests are kept.
+data/raw/*
+!data/raw/manifest.json
+!data/raw/archive/
+data/raw/archive/*
+!data/raw/archive/manifest.json
+
+# Chunked corpus: committed (no labels). Keep it in sync with scripts/chunk_corpus.py.
+
+# Annotator outputs and blind-sheet keys that annotators and adjudicators must not see.
+# The pair list and the dev/test split are committed; everything else under eval/keys is not.
+eval/cache/
+eval/keys/*
+!eval/keys/candidates.csv
+!eval/keys/candidates_items.csv
+!eval/keys/candidates_meta.json
+!eval/keys/split.csv
+!eval/keys/split_meta.json
+eval/validation_blind.csv
+eval/validation_*.csv
+eval/adjudication_sheet.csv
+eval/gold_labels.csv
+
+# Pre-registration stays untracked on purpose
+PREREGISTRATION.md
+
+# Model weights, HF cache, secrets
+.env
+.venv/
+venv/
+hf_cache/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.ckpt
+*.onnx
+
+# Python
+__pycache__/
+*.pyc

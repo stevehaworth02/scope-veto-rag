@@ -1,0 +1,86 @@
+{
+ "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "k": 20,
+ "seed": 20261023,
+ "n_candidates": 69334,
+ "n_within_organization": 50629,
+ "n_archived_vs_current": 18705,
+ "pairs_generated_per_rule_before_dedup": {
+  "all_org": 54434,
+  "heading_path": 0,
+  "knn_document": 0,
+  "section": 0,
+  "knn_org": 0,
+  "archived": 19080
+ },
+ "unique_candidates_containing_rule": {
+  "all_org": 50629,
+  "heading_path": 0,
+  "knn_document": 0,
+  "section": 0,
+  "knn_org": 0,
+  "archived": 18705
+ },
+ "unique_candidates_only_from_rule": {
+  "all_org": 50629,
+  "heading_path": 0,
+  "knn_document": 0,
+  "section": 0,
+  "knn_org": 0,
+  "archived": 18705
+ },
+ "dropped": {
+  "identical_pair_text": 3793,
+  "self_or_same_text": 22
+ },
+ "archived": {
+  "raw_chunks": 1428,
+  "dropped_identical_to_current": 119,
+  "collapsed_across_years": 381,
+  "unique_archived_chunks": 928
+ },
+ "section_depth_per_document": {},
+ "pilot_recall": {
+  "located_in_domain_pairs": 19,
+  "covered": 19,
+  "covered_pairs": [
+   "W01",
+   "W02",
+   "W03",
+   "W04",
+   "W05",
+   "W06",
+   "W07",
+   "W08",
+   "W09",
+   "W10",
+   "W11",
+   "WV1",
+   "WV2",
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B06",
+   "B07"
+  ],
+  "missed": []
+ },
+ "per_doc_a": {
+  "bobs_help_faq": 4147,
+  "bobs_help_returns": 1116,
+  "bobs_help_warranty": 3045,
+  "bobs_standard_warranty": 3315,
+  "bobs_standard_warranty@2019": 1300,
+  "bobs_standard_warranty@2021": 400,
+  "bobs_terms_of_sale": 780,
+  "bobs_terms_of_sale@2023": 1300,
+  "walmart_return_policy": 38226,
+  "walmart_return_policy@2020": 1140,
+  "walmart_return_policy@2021": 2440,
+  "walmart_return_policy@2022": 3500,
+  "walmart_return_policy@2023": 3010,
+  "walmart_return_policy@2024": 2840,
+  "walmart_return_policy@2025": 2775
+ }
+}

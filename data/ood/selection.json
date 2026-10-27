@@ -1,0 +1,1155 @@
+{
+ "selection_date": "2026-10-23",
+ "run_at_utc": "2026-10-23T18:23:50+00:00",
+ "seed": 20261023,
+ "candidate_listing_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/commercial-medical-drug-policies.html",
+ "n_candidates": 142,
+ "n_kept": 5,
+ "keep_rule": "Benefit Considerations contains 'exclusion' or 'exclusions' and one of: except, may allow, will cover, covered when (case-insensitive, word boundaries)",
+ "decisions": [
+  {
+   "policy_id": "ablative-treatment-spinal-pain",
+   "title": "Ablative Treatment for Spinal Pain \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/ablative-treatment-spinal-pain.pdf",
+   "sha256": "697685e4d9e2057972f97613e851db5e399ef49560e4819696df22009da83bfa",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "abnormal-uterine-bleeding-uterine-fibroids",
+   "title": "Abnormal Uterine Bleeding and Uterine Fibroids \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/abnormal-uterine-bleeding-uterine-fibroids.pdf",
+   "sha256": "c3688200623bce0387f1fc9a981249750aef240b25b817c28a0378696c604a83",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "airway-clearance-devices",
+   "title": "Airway Clearance Devices \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/airway-clearance-devices.pdf",
+   "sha256": "c97608be3ad9a98eebf139c7bdaee8843dbf39607fd0a379da768cad71c9c109",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "ambulance-services",
+   "title": "Ambulance Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/ambulance-services.pdf",
+   "sha256": "80c8f1ad3c0a12909a425a7706fbc968493532bc8c6b1e12620cae465d74be98",
+   "keep": true,
+   "reason": "exclusion=yes; secondary=\\bexcept\\b"
+  },
+  {
+   "policy_id": "apheresis",
+   "title": "Apheresis \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/apheresis.pdf",
+   "sha256": "dc8edba65dc5c28e3c6961d22767a216508aca6491664c4be32f634bd9255c92",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "autologous-cellular-therapy",
+   "title": "Autologous Cellular Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/autologous-cellular-therapy.pdf",
+   "sha256": "a57d23191472d0d8a421b88ad6b8ae5481d165bc4b97f98300ae416e58a44925",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "bariatric-surgery",
+   "title": "Bariatric Surgery \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+   "sha256": "26586adf078c37a9e14c2725555238eb5b28c9664dfa707a753a7a2048e97600",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "beds-mattresses",
+   "title": "Beds and Mattresses \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/beds-mattresses.pdf",
+   "sha256": "2141e3df98e296032053041d601f0f818891ee677aec80fc35cfd044a4b33806",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "breast-imaging-screening-diagnosing-cancer",
+   "title": "Breast Imaging for Screening and Diagnosing Cancer \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-imaging-screening-diagnosing-cancer.pdf",
+   "sha256": "bfda6a99929b1816e6ca9d4daeafb105c2b7a67e4600df575874f1013688a824",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "breast-reconstruction",
+   "title": "Breast Reconstruction \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reconstruction.pdf",
+   "sha256": "3cb4be1665b3058001377e1b2793e6cd81d5577bbf063bae05b1c027d407bdc8",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "bronchial-thermoplasty",
+   "title": "Bronchial Thermoplasty \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bronchial-thermoplasty.pdf",
+   "sha256": "c922defee561eb28e77310185f683b7ec9598161060c6d9b22244b8c21d68b99",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "brow-ptosis-eyelid-repair",
+   "title": "Brow Ptosis and Eyelid Repair \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/brow-ptosis-eyelid-repair.pdf",
+   "sha256": "f1b6b20f1288b36c78c90e204a13b5def8dea4ac9afb3b5f6f142c8ff96dd2d4",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "cardiology-procedures-evicore-ohp",
+   "title": "Outpatient Cardiology Procedures for EviCore Arrangement (for Oxford Only) \u2013 Oxford Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cardiology-procedures-evicore-ohp.pdf",
+   "sha256": "e808e14797537f1a48f6c9ad35e8c7777daca4efc5e9113570d90e1b1f264623",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "cardiovascular-disease-risk-tests",
+   "title": "Cardiovascular Disease Risk Tests \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cardiovascular-disease-risk-tests.pdf",
+   "sha256": "0bf2b4a90de15b6ce33d3d5f7bd4884f0ded8ac14929d4e9ebb78448a0e813e1",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "carrier-testing-for-genetic-diseases",
+   "title": "Carrier Testing Panels for Genetic Diseases \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/carrier-testing-for-genetic-diseases.pdf",
+   "sha256": "661df7ed44270c3ee512a9845388345d8f85b8a25588166dc34fb58306433202",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "category-iii-codes",
+   "title": "Category III Codes \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/category-iii-codes.pdf",
+   "sha256": "8f047def016b436634ce11032f4e3a12f93fc6e567efa050210f8f15e2ae834e",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "catheter-ablation-atrial-fibrillation",
+   "title": "Catheter Ablation for Atrial Fibrillation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/catheter-ablation-atrial-fibrillation.pdf",
+   "sha256": "12e2de40487d81848c39580866f20e43a82ed4f39cb4dd09ef0aabc94bf14cb3",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "cell-free-fetal-dna-testing",
+   "title": "Cell-Free Fetal DNA Testing \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cell-free-fetal-dna-testing.pdf",
+   "sha256": "f741805b88553b29c55acd72b75d8b76b81b139d555217e8ba9eaa4b386d118e",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "chelation-therapy-non-overload-conditions",
+   "title": "Chelation Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/chelation-therapy-non-overload-conditions.pdf",
+   "sha256": "224c646905901d6799fbb27ed09ad91ccda63cfd2b52f5664b7fec0a66b7c4f9",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "chemotherapy-observation-inpatient-hospitalization",
+   "title": "Chemotherapy Observation or Inpatient Hospitalization \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/chemotherapy-observation-inpatient-hospitalization.pdf",
+   "sha256": "87535edb2327b8f6a961559df08ca6a509ed770e4cc7369bebccd1e092e5960d",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "chromosome-microarray-testing",
+   "title": "Chromosome Microarray Testing (Non-Oncology Conditions) \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/chromosome-microarray-testing.pdf",
+   "sha256": "2881d93ce82e89b6ef38c097688e3b411e95083d852e7129c3e6144548ba771c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "clinical-trials",
+   "title": "Clinical Trials \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/clinical-trials.pdf",
+   "sha256": "1f0ae8f1e1a025385eaf3d31c3d6c8b5bb9562aa9de23b5a193aafedc195ca31",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "cochlear-implants",
+   "title": "Cochlear Implants \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+   "sha256": "8b8efe16c9c5913bc71f529fcaf443bf455ca0b3f48a37a9b0cac5dfac557ff2",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "cognitive-rehabilitation",
+   "title": "Cognitive Rehabilitation and Coma Stimulation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cognitive-rehabilitation.pdf",
+   "sha256": "273f1b2f655dff7fcf2dc438b72ecc116f3a561b46dde0a4892bb125d4a8a5ed",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "collagen-crosslinks-biochemical-markers-bone-turnover",
+   "title": "Collagen Crosslinks and Biochemical Markers of Bone Turnover \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/collagen-crosslinks-biochemical-markers-bone-turnover.pdf",
+   "sha256": "fe146ced8e9e557062cdbdd5378b0369599003420e6270c09b37224e1094abb9",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "computer-assisted-surg-nav-musculoskeletal-procs",
+   "title": "Computer-Assisted Surgical Navigation for Musculoskeletal Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/computer-assisted-surg-nav-musculoskeletal-procs.pdf",
+   "sha256": "08f6b7b463e3b34c1fc9d49d8d53b04e97e5c8fa54b0177d2601677ca9de05a2",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "computerized-dynamic-posturography",
+   "title": "Computerized Dynamic Posturography \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/computerized-dynamic-posturography.pdf",
+   "sha256": "26e14ac326e1b6dcd6358e35b5c4a822dac35f9727c772388622165c556b58f9",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "continuous-glucose-monitoring-insulin-delivery-managing-diabetes",
+   "title": "Continuous Glucose Monitoring and Insulin Delivery for Managing Diabetes \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/continuous-glucose-monitoring-insulin-delivery-managing-diabetes.pdf",
+   "sha256": "6b2de41514547796de17a0e2816dd08f407e46e0b87bfe71a1e76fb993f85e77",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "cosmetic-and-reconstructive-procedures",
+   "title": "Cosmetic and Reconstructive Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cosmetic-and-reconstructive-procedures.pdf",
+   "sha256": "6878a66592325de245f549a7abec935d44178d74213c88491c953677b66232a8",
+   "keep": true,
+   "reason": "exclusion=yes; secondary=\\bexcept\\b"
+  },
+  {
+   "policy_id": "deep-brain-cortical-stimulation",
+   "title": "Deep Brain and Cortical Stimulation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/deep-brain-cortical-stimulation.pdf",
+   "sha256": "cd658a85cd644d8257edf78752b42d8ef4576181b893f7a6f9b06bad32666506",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "diagnostic-dynamic-spinal-vertebral-analysis",
+   "title": "Diagnostic Dynamic Spinal Visualization and Vertebral Motion Analysis \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/diagnostic-dynamic-spinal-vertebral-analysis.pdf",
+   "sha256": "44141c4b7558acda9c4dd5f50af075c5e8d002724675f706df7491ba60b820a5",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "discogenic-pain-treatment",
+   "title": "Discogenic Pain Treatment \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/discogenic-pain-treatment.pdf",
+   "sha256": "f91958c92aa3f0cf5c77213addff583532223ba5b8a03c676fe43dee568682d7",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "dme-equipment-orthotics-ostomy-medical-supplies-repairs-replacements",
+   "title": "Durable Medical Equipment, Orthotics, Medical Supplies, and Repairs/Replacements \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/dme-equipment-orthotics-ostomy-medical-supplies-repairs-replacements.pdf",
+   "sha256": "e2d72ab57654e5ac54d038cf71fcaad4e5f9c8e832c67797d776646a85c0a78a",
+   "keep": true,
+   "reason": "exclusion=yes; secondary=\\bexcept\\b,\\bcovered when\\b"
+  },
+  {
+   "policy_id": "elective-inpatient-services",
+   "title": "Elective Inpatient Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/elective-inpatient-services.pdf",
+   "sha256": "59a1cd484f00594e4196efea95a58e6ea60a4f4b367d0b5ebf7e0122f545d308",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "electric-tumor-treatment-field-therapy",
+   "title": "Electric Tumor Treatment Field Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electric-tumor-treatment-field-therapy.pdf",
+   "sha256": "f44b5446e1f8a2a642afe59a32ce12f0b450f2e2852eb47e2c8262383d813c61",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "electrical-stimulation-electromagnetic-therapy-wounds",
+   "title": "Electromagnetic Therapy for Wounds \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-stimulation-electromagnetic-therapy-wounds.pdf",
+   "sha256": "944da8b370b956648082a6356ee67961559e76666af740dda26064741de3e7f0",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "electrical-stimulation-treatment-pain-muscle-rehabilitation",
+   "title": "Electrical Stimulation for the Treatment of Pain and Muscle Rehabilitation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-stimulation-treatment-pain-muscle-rehabilitation.pdf",
+   "sha256": "74fa82240c3d61f3316ae38842582cefc2d372552b921f521007755466668c94",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "electrical-ultrasound-bone-growth-stimulators",
+   "title": "Electrical and Ultrasonic Bone Growth Stimulators \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/electrical-ultrasound-bone-growth-stimulators.pdf",
+   "sha256": "1c83635f4e8a49728e638e1283b9d9d807462c317ab17640736836b09acca038",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "enteral-nutrition",
+   "title": "Enteral Nutrition (Oral and Tube Feeding) \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/enteral-nutrition.pdf",
+   "sha256": "dd78e33c29f03e77668e608bac1c288dec446ce691b9149a910e72c0834dca5d",
+   "keep": true,
+   "reason": "exclusion=yes; secondary=\\bexcept\\b"
+  },
+  {
+   "policy_id": "epidural-steroid-injections-spinal-pain",
+   "title": "Epidural Steroid Injections for Spinal Pain \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/epidural-steroid-injections-spinal-pain.pdf",
+   "sha256": "641b7592e7f1b82614c94bd8cb426522c78d722f9c9538930a1ad1cf912a403f",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "epiduroscopy-epidural-lysis-adhesions-discography",
+   "title": "Epiduroscopy, Epidural Lysis of Adhesions, and Discography \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/epiduroscopy-epidural-lysis-adhesions-discography.pdf",
+   "sha256": "d0bb9418d2c93f6fc8761349efeb4dde9d904d894a2e167c00711c2f88f8248d",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "extracorporeal-shock-wave-therapy",
+   "title": "Extracorporeal Shock Wave Therapy (ESWT) for Musculoskeletal Conditions and Soft Tissue Indications \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/extracorporeal-shock-wave-therapy.pdf",
+   "sha256": "0952711d6793d698d20c9f1b46d8fe46ebad81606d954d5ad8e065b62cb2ebeb",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "facet-joint-injections-spinal-pain",
+   "title": "Facet Joint and Medial Branch Block Injections for Spinal Pain \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/facet-joint-injections-spinal-pain.pdf",
+   "sha256": "b7c55460d8ccaa47aec9b16564b2aad12235be85e6535831d3b8159fb1faaae1",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "fda-companion-diagnostic-testing",
+   "title": "FDA Cleared or Approved Companion Diagnostic Testing \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/fda-companion-diagnostic-testing.pdf",
+   "sha256": "2965022a6e82f0dee1f888d65be0ceb82cdf49c942ecd697395d076080d224a1",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "gastrointestinal-motility-disorders-diagnosis-treatment",
+   "title": "Gastrointestinal Disorders Diagnostic Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/gastrointestinal-motility-disorders-diagnosis-treatment.pdf",
+   "sha256": "ab48d3884cff9e5d7408bad14759577a733e19482cd8ed33a90d5c2825a41d28",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "gastrointestinal-pathogen-testing-infectious-diarrhea",
+   "title": "Gastrointestinal Pathogen Nucleic Acid Detection Panel Testing for Infectious Diarrhea \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/gastrointestinal-pathogen-testing-infectious-diarrhea.pdf",
+   "sha256": "f6ec32cccef9e7ead54b04705cf5342a8226d9526a2dc068d42a3719f050d035",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "gender-dysphoria-treatment",
+   "title": "Gender Dysphoria Treatment \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/gender-dysphoria-treatment.pdf",
+   "sha256": "1979c961fcf53ddd554800cf223e58c29d05614b100980c3ec7cf5693ac0433f",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "genetic-testing-cardiac-disease",
+   "title": "Genetic Testing for Cardiac Disease \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/genetic-testing-cardiac-disease.pdf",
+   "sha256": "34fb04e57b6f754e8a9264186dee58561c8230b1926f74faa333ff08d32ebad2",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "genetic-testing-hereditary-cancer",
+   "title": "Genetic Testing for Hereditary Cancer \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/genetic-testing-hereditary-cancer.pdf",
+   "sha256": "9b8657b35264bc0976cf9c416de736dd12880b8e7adf608aaf1c69c887cba780",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "genetic-testing-neuromuscular-disorders",
+   "title": "Genetic Testing for Neurological Disorders \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/genetic-testing-neuromuscular-disorders.pdf",
+   "sha256": "bfe9406bca4a63b66dbf2c9fcd5529840974c2469960d550a3ffc476616d12b4",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "glaucoma-surgical-treatments",
+   "title": "Glaucoma Surgical Treatments \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/glaucoma-surgical-treatments.pdf",
+   "sha256": "d82bd9137f7c0d28a0c8eb4e28e246b8a77a3b4d031e2167bcf50797c5958b51",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "gynecomastia-surgery",
+   "title": "Gynecomastia Surgery \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/gynecomastia-surgery.pdf",
+   "sha256": "3328779c5f8a60a28f053b584a79f5ad870497143a280eda24c6fbb3ec5327d0",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "habilitative-services-outpatient-rehabilitation-therapy",
+   "title": "Habilitation and Rehabilitation Therapy (Occupational, Physical, and Speech) \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/habilitative-services-outpatient-rehabilitation-therapy.pdf",
+   "sha256": "f61ee61bd7bac9b7c25f50cd2aba751a2278e363de244a97bc7c2682dd8cf61d",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "hearing-aids-devices-including-wearable-bone-anchored-semi-implantable",
+   "title": "Hearing Aids and Devices Including Wearable, Bone-Anchored, and Semi-Implantable \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hearing-aids-devices-including-wearable-bone-anchored-semi-implantable.pdf",
+   "sha256": "ebdc84ed796f73e396bbd60289584b7e10978a305e3250a750faf3f5ffd389d7",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "home-health-care",
+   "title": "Home Health, Skilled, and Custodial Care Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/home-health-care.pdf",
+   "sha256": "0859983b2a46c3ba66e713a49ce233e0688ffed55302b1353f12ec384b60dc09",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "home-traction-therapy",
+   "title": "Home Traction Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/home-traction-therapy.pdf",
+   "sha256": "bbe472efe915476773a9cb5528d6073868e69676b171602755bc787fff49c579",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "hospital-services-observation-inpatient",
+   "title": "Hospital Services: Observation and Inpatient \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hospital-services-observation-inpatient.pdf",
+   "sha256": "da37af3cb57dc169ad6cbf081524191bb7da83c9dc88e032a49ddf6001945879",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "hyperbaric-topical-oxygen-therapy",
+   "title": "Hyperbaric Oxygen Therapy and Topical Oxygen Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+   "sha256": "4842e83070c0874eb20a571d3e4920ce05949f317aaad1b1cf0d4b48a4be8bdf",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "hysterectomy",
+   "title": "Hysterectomy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hysterectomy.pdf",
+   "sha256": "40fbc4e334f47a6ca5c6e8d7ff55d532d1e82598777d3f1cc4831126c421dfb8",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "implantable-recorders-wearable-monitors",
+   "title": "Implantable Loop Recorders and Wearable Heart Rhythm Monitors \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/implantable-recorders-wearable-monitors.pdf",
+   "sha256": "afa9c0f030c000469d369cc06e73c1ca92133756dc5b0c321783cd74d3d740f5",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "implanted-electrical-stimulator-spinal-cord",
+   "title": "Implanted Electrical Stimulator for the Spinal Cord \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/implanted-electrical-stimulator-spinal-cord.pdf",
+   "sha256": "f3807fe648eada0a90b0bdba3f95040bdf06c8e0f14b44f242f68b487de798a5",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "implanted-spinal-drug-delivery-systems",
+   "title": "Implanted Spinal Drug Delivery Systems \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/implanted-spinal-drug-delivery-systems.pdf",
+   "sha256": "0db7609e3c76d948d7dc7ee54f55e60a027120504740e7509a666c36cb490029",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "infertility-diagnosis-treatment",
+   "title": "Infertility Diagnosis, Treatment, and Fertility Preservation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/infertility-diagnosis-treatment.pdf",
+   "sha256": "f5c398dd0c382f0b17130245c7f9cd47c51b2b81e4c082ad196adc82ad7a50ad",
+   "keep": true,
+   "reason": "exclusion=yes; secondary=\\bcovered when\\b"
+  },
+  {
+   "policy_id": "inhaled-nitric-oxide-therapy",
+   "title": "Inhaled Nitric Oxide Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/inhaled-nitric-oxide-therapy.pdf",
+   "sha256": "65bb191fa4ba42eb6e0208d7610df8491a51a1def3fbf9c3de4013b153689b0b",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "injectables-reconstructive-procedures",
+   "title": "Injectable Dermal Fillers and Bulking Agents \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/injectables-reconstructive-procedures.pdf",
+   "sha256": "f300c3239d4c55027d4b9d7429f9301d00d8d552082299e61826c74441ec761e",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "intensity-modulated-radiation-therapy",
+   "title": "Intensity-Modulated Radiation Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/intensity-modulated-radiation-therapy.pdf",
+   "sha256": "a50765b4549e74cd1c0ea2506e45867dcc70688d24e3f181f5c3848b82128bc9",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "interspinous-fusion-decompression-devices",
+   "title": "Interspinous Fusion and Decompression Devices \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/interspinous-fusion-decompression-devices.pdf",
+   "sha256": "f26c712d91f863064d2ea7d5e7a19deb18f999363ba5119da744b4eee16d9bc9",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "light-laser-therapy",
+   "title": "Light and Laser Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/light-laser-therapy.pdf",
+   "sha256": "e455cfa7700fb113c2dd29ce7578fca4d359f321bad94fc684b80936165ff8c7",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "liposuction-lipedema",
+   "title": "Liposuction for Lipedema \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/liposuction-lipedema.pdf",
+   "sha256": "dd198ab5aa0958e1abf59ded6167a376e202ed34cc27920b9fcbd1c8b128059c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "lower-endovascular-procedures",
+   "title": "Lower Extremity Endovascular Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lower-endovascular-procedures.pdf",
+   "sha256": "78fb0613dc2deaab18ae2926902541c8e275a3fab75947d2450aa4f76d4024be",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "lower-extremity-prosthetics",
+   "title": "Lower Extremity Prosthetics \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/lower-extremity-prosthetics.pdf",
+   "sha256": "d8f3cb595ba68e7b2aa74735badec86c938831d679a216fc1600a7e69c6327c2",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "manipulation-under-anesthesia",
+   "title": "Manipulation Under Anesthesia \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/manipulation-under-anesthesia.pdf",
+   "sha256": "7daef80d29df58d4604e4697913ece47af75897e4b1eb07054dbac0af26bf3a7",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "manipulative-therapy",
+   "title": "Manipulative Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/manipulative-therapy.pdf",
+   "sha256": "775a4c499b636970814f3ff5c973fd585e740323ecb5a24c8e6592a83783510f",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "mechanical-stretching-devices",
+   "title": "Mechanical Stretching Devices \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/mechanical-stretching-devices.pdf",
+   "sha256": "914bc4a33338db2fce7fddc4a58cf0d874c3c2fb3e007519e2d59cd25228ad48",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "medical-policy-update-bulletin-august-2026",
+   "title": "08/01/2026 \u2013 UnitedHealthcare Commercial Medical Policy Update Bulletin: August 2026",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/medical-policy-update-bulletin-august-2026.pdf",
+   "sha256": "0dbcb11c2326db97ca7676f1cda3fce785d8dd669074ca28aadbbc072a720bb6",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "medical-policy-update-bulletin-october-2026",
+   "title": "10/01/2026 \u2013 UnitedHealthcare Commercial Medical Policy Update Bulletin: October 2026",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/medical-policy-update-bulletin-october-2026.pdf",
+   "sha256": "6ce7e9efdd55d356c1568dea61dcef69e2aeb2ac46355314f091b2f0b4dfb745",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "medical-policy-update-bulletin-september-2026",
+   "title": "09/01/2026 \u2013 UnitedHealthcare Commercial Medical Policy Update Bulletin: September 2026",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/medical-policy-update-bulletin-september-2026.pdf",
+   "sha256": "7bf339fd9c3a1f9f7185592f27a62a7e2993504fca3f02e741519502f0cf2d74",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "minimally-invasive-procedures-gerd-achalasia",
+   "title": "Minimally Invasive Procedures for the Treatment of Upper Gastrointestinal Diseases \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/minimally-invasive-procedures-gerd-achalasia.pdf",
+   "sha256": "af9eee12406a6eb082f98a3bead6cbe64b49af5efa53e9b510e6fa48cb9d52f2",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "minimally-invasive-spine-surgery",
+   "title": "Minimally Invasive Spine Surgery Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/minimally-invasive-spine-surgery.pdf",
+   "sha256": "435fc9237ae0aef2b86845f50d75e6682376460511579d40fa700f9699c8d551",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "molecular-oncology-hematologic-cancer-diagnosis",
+   "title": "Molecular Oncology Testing for Hematologic Cancer Diagnosis, Prognosis, and Treatment Decisions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/molecular-oncology-hematologic-cancer-diagnosis.pdf",
+   "sha256": "f592f7ec359071c5bd61b77f944110d9b1c5cef6bed345bfc7c70b927a537357",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "molecular-oncology-testing-for-cancer",
+   "title": "Molecular Oncology Testing for Solid Tumor Cancer Diagnosis, Prognosis, and Treatment Decisions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/molecular-oncology-testing-for-cancer.pdf",
+   "sha256": "f40e812e635f13a2485b2a301c17c05e06007b67e79c0519327b8249aef8b4d4",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "motorized-spinal-traction",
+   "title": "Motorized Spinal Traction \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/motorized-spinal-traction.pdf",
+   "sha256": "d24cf9056c7a9dbbcafda4c9899ef1b3735aee38fc36e8e9b5a8ff903d6b675c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "mpub-archive-uhc",
+   "title": "UnitedHealthcare Commercial Medical Policy Update Bulletin Archive",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/mpub-archive-uhc.pdf",
+   "sha256": "06a391296348a066de0364450ecb3e78c8ef50716c7534e1d2d2fb7588e0edd5",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "mri-ct-scan-site-of-service",
+   "title": "Magnetic Resonance Imaging (MRI) and Computed Tomography (CT) Scan \u2013 Site of Service \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/mri-ct-scan-site-of-service.pdf",
+   "sha256": "1d596db0b5ffda2d64fda2bd29d32a639294744f136289757adc34d81c5ba516",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "negative-pressure-wound-therapy",
+   "title": "Negative Pressure Wound Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf",
+   "sha256": "a979e3e08bc38f8b545aa0ed133fab0240ada5aa2ad018fa8e90bc2896ee3397",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "neurophysiologic-testing",
+   "title": "Neurophysiologic Testing and Monitoring \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/neurophysiologic-testing.pdf",
+   "sha256": "23695213b48c0c28b5da39e444472050c7100e501d0ccdde05dca9e66964d0a6",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "noncontact-warming-therapy-ultrasound-therapy-wounds",
+   "title": "Noncontact Warming Therapy, Ultrasound Therapy, and Fluorescence Imaging for Wounds \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/noncontact-warming-therapy-ultrasound-therapy-wounds.pdf",
+   "sha256": "9f8b7692d88b9b46d8fe1a27db4c3fdbb6aa64d38f246552dad4eae9dab53536",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "obstructive-sleep-apnea-treatment",
+   "title": "Obstructive and Central Sleep Apnea Treatment \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/obstructive-sleep-apnea-treatment.pdf",
+   "sha256": "453dd185bb047a604a1f256a8a5ab990ea7d803878e33923a5d88c6b5456e845",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "occipital-neuralgia-headache-treatment",
+   "title": "Occipital Nerve Injections and Ablation (Including Occipital Neuralgia and Headache) \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/occipital-neuralgia-headache-treatment.pdf",
+   "sha256": "e8d0fe07deb88e911f6ee0172871bc85da1f568bc41232761b418984dee8adec",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "ocular-photoscreening",
+   "title": "Ocular Photoscreening \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/ocular-photoscreening.pdf",
+   "sha256": "b567329601e2f6be6fe36dda52e61b25278558a202c171f41f0ddb114f0fc308",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "omnibus-codes",
+   "title": "Omnibus Codes \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/omnibus-codes.pdf",
+   "sha256": "063ceac6f3249e9ab3415a7eaa76815cfcabb7346abb42653c645fae530a4a91",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "orthognathic-jaw-surgery",
+   "title": "Orthognathic (Jaw) Surgery \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/orthognathic-jaw-surgery.pdf",
+   "sha256": "fc1f51aa747e4e5c0f2fd89cf44c1ac12a3d41a57665484e38fe2d1485423114",
+   "keep": false,
+   "reason": "exclusion=no; secondary=\\bcovered when\\b"
+  },
+  {
+   "policy_id": "otoacoustic-emissions-testing-ohp",
+   "title": "Otoacoustic Emissions Testing (For Oxford Only) \u2013 Oxford Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/otoacoustic-emissions-testing-ohp.pdf",
+   "sha256": "6e03165959ede1a4aa55a274fa4fda39f95bc8c6a5f7f24cd70e06d95863186b",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "outpatient-surg-procedures-site-service",
+   "title": "Outpatient Surgical Procedures \u2013 Site of Service \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/outpatient-surg-procedures-site-service.pdf",
+   "sha256": "335464484ff01fdb365e993b5f11e7dcb5be8038712522792efe6510f49f9d40",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "panniculectomy-body-contouring-procedures",
+   "title": "Panniculectomy Surgery \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/panniculectomy-body-contouring-procedures.pdf",
+   "sha256": "800230bda92029ebae39bb237a93e9ac40fb5f21a53191bd7e8d19259d719222",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "percutaneous-neuroablation-cancer-pain-trigeminal-neuralgia",
+   "title": "Percutaneous Neuroablation for Pancreatic Cancer Pain, Severe Cancer Pain, and Trigeminal Neuralgia \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/percutaneous-neuroablation-cancer-pain-trigeminal-neuralgia.pdf",
+   "sha256": "de6e024cb24a8ea411777b2cdbe74ba6fa9676a8ed53819022843bfa80be8149",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "percutaneous-patent-foramen-ovale-closure",
+   "title": "Percutaneous Patent Foramen Ovale (PFO) Closure \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/percutaneous-patent-foramen-ovale-closure.pdf",
+   "sha256": "1ace67efbc84895fcc17fef05e7563652207541db2016e3d82430535e09d0644",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "percutaneous-vertebroplasty-kyphoplasty",
+   "title": "Percutaneous Vertebroplasty and Kyphoplasty \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/percutaneous-vertebroplasty-kyphoplasty.pdf",
+   "sha256": "98e4a6ed14cae0bc599e61dddacc9162cfbeeb3a28b863bfb52e95c5330cb787",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "pharmacogenetic-testing",
+   "title": "Pharmacogenetic Panel Testing \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/pharmacogenetic-testing.pdf",
+   "sha256": "81efcc96a7c86eddab21f04fdbb5642ca2662b76260f1449ca4d9048e38d9451",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "plagiocephaly-craniosynostosis-treatment",
+   "title": "Plagiocephaly and Craniosynostosis Treatment \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/plagiocephaly-craniosynostosis-treatment.pdf",
+   "sha256": "b402c371f3cbf474ca3f5bd738311482a32f01def545fb1ef6010e4956cbcb9b",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "pneumatic-compression-devices",
+   "title": "Pneumatic Compression Devices \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/pneumatic-compression-devices.pdf",
+   "sha256": "1b5e923b6e4b3c7629a188503feacc6ef7208086c48dfec719e9276987f84258",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "preimplantation-genetic-testing",
+   "title": "Preimplantation Genetic Testing and Related Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/preimplantation-genetic-testing.pdf",
+   "sha256": "7ce63607c584326d22b5cd06b3b5b30bfc54d7510471b136afdd830266bd762b",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "preventive-care-services",
+   "title": "Preventive Care Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/preventive-care-services.pdf",
+   "sha256": "9ce218c1abb7b6557b0b9f05162d824f7e8e3ba99893e2740e551cd13baa85f5",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "private-duty-nursing-services",
+   "title": "Private Duty Nursing Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/private-duty-nursing-services.pdf",
+   "sha256": "fd6ba2f94153431e8c93e9f2e92eedc57a38628efbd7e0f504ae967840b792fe",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "prolotherapy-platelet-rich-plasma-therapies",
+   "title": "Prolotherapy and Platelet Rich Plasma Therapies \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/prolotherapy-platelet-rich-plasma-therapies.pdf",
+   "sha256": "3d710ca9c859f3360fd6ac86aa9c6fe4715f8d893de3d595474871d802b2fe47",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "prostate-surgery",
+   "title": "Prostate Surgeries and Interventions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/prostate-surgery.pdf",
+   "sha256": "de63e9dc31b955f9db8be245929a53891667cc03313a5066f46c6fbaa5cd5667",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "proton-beam-radiation-therapy",
+   "title": "Proton Beam Radiation Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/proton-beam-radiation-therapy.pdf",
+   "sha256": "5e06d52a177cf33912cca1fa8217a4772af56cc034a677e5e7f189e04d0823e0",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "radiation-therapy-fractionation-image-special-services",
+   "title": "Radiation Therapy: Fractionation, Image-Guidance, and Special Services \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/radiation-therapy-fractionation-image-special-services.pdf",
+   "sha256": "a29001087415584d967902fdab5b29090c887c2644c08034fa6637050861325d",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "radiology-procedures-evicore-ohp",
+   "title": "Outpatient Radiology Procedures for EviCore Arrangement (for Oxford Only) \u2013 Oxford Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/radiology-procedures-evicore-ohp.pdf",
+   "sha256": "efb4d792aad9238c65e42eec5b442d8bd581f329fb8fd0a53cd8452cb1bb2eb2",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "respiratory-pathogen-nuceleic-acid",
+   "title": "Respiratory Pathogen Nucleic Acid Detection Testing \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/respiratory-pathogen-nuceleic-acid.pdf",
+   "sha256": "b72dcb99c7e6fceb044530794cb154d37133eb10a00cd3bb9020dc756fd6db64",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "rhinoplasty-other-nasal-surgeries",
+   "title": "Rhinoplasty and Other Nasal Procedures \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/rhinoplasty-other-nasal-surgeries.pdf",
+   "sha256": "48658ceb5bad835e32ba3c275a36bf87a62862b5669953a91ef48ce3ef68d6dd",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "sacral-nerve-stimulation",
+   "title": "Sacral Nerve Stimulation for Urinary and Fecal Indications \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sacral-nerve-stimulation.pdf",
+   "sha256": "247c0c2bc3bc1485b5f57b2419b62c93457ed244c6d1f2238ddd52352e3c388c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "sacroiliac-joint-interventions",
+   "title": "Sacroiliac Joint Interventions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sacroiliac-joint-interventions.pdf",
+   "sha256": "aa1b4696abee440f54130add551307e188ce6305ab27d62701edc6f6a292c94c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "sensory-integration-therapy-auditory-integration-training",
+   "title": "Sensory Integration Therapy and Auditory Integration Training \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sensory-integration-therapy-auditory-integration-training.pdf",
+   "sha256": "552b5249ab28bb3519b410f69596ed88efb24eef4a7fc63f73bb26343595a4fe",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "sinus-surgeries-interventions",
+   "title": "Sinus Surgeries and Interventions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sinus-surgeries-interventions.pdf",
+   "sha256": "77929565e5d586669a42affd9254758440f08dfe4758d9d2da980b4977efa778",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "skin-soft-tissue-substitutes",
+   "title": "Skin and Soft Tissue Substitutes \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/skin-soft-tissue-substitutes.pdf",
+   "sha256": "4de67f6b7f25fb7b7cbc25e3d936b6d0207ea1e03a31ad02dead179bcd1d68b7",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "sleep-studies",
+   "title": "Sleep Studies \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sleep-studies.pdf",
+   "sha256": "d50a2414f268e4b4080cf7c37374c84f0edcd2ee0a49d2f590565588402cac3c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "spinal-fusion-bone-healing-products",
+   "title": "Spinal Fusion and Bone Healing Enhancement Products \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/spinal-fusion-bone-healing-products.pdf",
+   "sha256": "2a7e2d263d721eddb194b098beba338673097d68a6b165a19d3d5ff904ecd38a",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "spinal-fusion-decompression",
+   "title": "Spinal Fusion and Decompression \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/spinal-fusion-decompression.pdf",
+   "sha256": "e16cbbe9c5a433419678b3bfb7011da14b0437c59c73147681c9111cfdc6e104",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "stereotactic-body-radiation-therapy-radiosurgery",
+   "title": "Stereotactic Body Radiation Therapy and Stereotactic Radiosurgery \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/stereotactic-body-radiation-therapy-radiosurgery.pdf",
+   "sha256": "3ac747d2bf926c8fa04c5c9d382b7207a2b56a13f077aa037723d0ba2bc407d5",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-ankle",
+   "title": "Surgery of the Ankle \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-ankle.pdf",
+   "sha256": "74d67f2761ec892e422502264b7328d0ff9a9a5b8a5f443d2f591ad8d914ec4c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-elbow",
+   "title": "Surgery of the Elbow \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-elbow.pdf",
+   "sha256": "a8961fa3c8fa3bbed28d77dc21708baa2f70d8f47d4a0df3e2700a16eabf7130",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-foot",
+   "title": "Surgery of the Foot \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-foot.pdf",
+   "sha256": "47f260edd258c5488be163147ccdc9576a80b9cc84a83c6c485888eaf9a4180e",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-hand-wrist",
+   "title": "Surgery of the Wrist or Thumb \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-hand-wrist.pdf",
+   "sha256": "745a2b8c712b47589145a9cc9e48d6d1c4c8bb99cb70410aa71f0afa03cd410a",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-hip",
+   "title": "Surgery of the Hip \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-hip.pdf",
+   "sha256": "9fdc9d17a35241ee75426da5eb4f2773336d121c50e8334b9f912ca72a917f3f",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-knee",
+   "title": "Surgery of the Knee \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-knee.pdf",
+   "sha256": "5fafd91fcd745b0312a21301a0c98105da22b71b5a023c8e6471e080088f5b5e",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgery-shoulder",
+   "title": "Surgery of the Shoulder \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgery-shoulder.pdf",
+   "sha256": "0c735901adcd91357ad5ab28085513024894bf622cdff10a09be77a4d63c017b",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "surgical-ablative-procedures-venous-insufficiency-varicose-veins",
+   "title": "Surgical and Ablative Procedures for Venous Insufficiency and Varicose Veins \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgical-ablative-procedures-venous-insufficiency-varicose-veins.pdf",
+   "sha256": "88b19c3b96a3350bcd10a288a1250f59594525dd7b03fa64c7324957d6ea3ef4",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "surgical-treatment-lymphedema",
+   "title": "Surgery for the Prevention and Treatment of Lymphedema \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/surgical-treatment-lymphedema.pdf",
+   "sha256": "7340901690e5e2dfb22fbb960b674fd2a295498c410a6c9a144f002e83898c0d",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "sympathetic-blockade",
+   "title": "Sympathetic Blockade \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sympathetic-blockade.pdf",
+   "sha256": "75684774ba737029ad1d303f5ebf318ddac5e6394fe034a245a89dab6aa8a166",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "temporomandibular-joint-disorders",
+   "title": "Treatment of Temporomandibular Joint Disorders \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/temporomandibular-joint-disorders.pdf",
+   "sha256": "cf6fee3bd6da21ad9bacca87d7797f684d7612f523e3f7b3108dfdcebb85d433",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "total-artificial-disc-replacement-spine",
+   "title": "Total Artificial Disc Replacement for the Spine \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/total-artificial-disc-replacement-spine.pdf",
+   "sha256": "858f9130f5ba661442cb8468b909aa0544453dab701cf6c67b022d6f6441bf68",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "transarterial-radioembolization",
+   "title": "Transarterial Radioembolization (TARE)/ Selective Internal Radiation Therapy (SIRT) for the Treatment of Malignant Cancers of the Liver \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transarterial-radioembolization.pdf",
+   "sha256": "be33d18d2bc8b9975e7ff0126b5a0360a31e078ecbc5a4c4f45f03d76f6744db",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "transcatheter-heart-valve-procedures",
+   "title": "Transcatheter Procedures for Heart Valve Conditions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+   "sha256": "7a559ca8ee7a692269d59d5c5d4c5dbf240470937d5e543c1a9446b609f51067",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "transcranial-magnetic-stimulation",
+   "title": "Transcranial Magnetic Stimulation for Treating Physical Health Conditions \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcranial-magnetic-stimulation.pdf",
+   "sha256": "06f5262b396fada4464a365f5c0b5e285bef6afc0a6a67c8dc22e72ae82e4d4c",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "umbilical-cord-blood-harvesting-and-storage-future-use",
+   "title": "Umbilical Cord Blood Harvesting and Storage for Future Use \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/umbilical-cord-blood-harvesting-and-storage-future-use.pdf",
+   "sha256": "e5eaaad2d573274730b53621f2e94e222d2f929ab37e1a15598fa0942e0d570e",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "upper-extremity-prosthetic-devices",
+   "title": "Upper Extremity Prosthetic Devices \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/upper-extremity-prosthetic-devices.pdf",
+   "sha256": "cffca9ce340e22d8bbfab8a2d1249533691c9785e89d973d5e431f880cab9722",
+   "keep": false,
+   "reason": "exclusion=yes; secondary=none"
+  },
+  {
+   "policy_id": "vagus-nerve-stimulation",
+   "title": "Vagus and External Trigeminal Nerve Stimulation \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf",
+   "sha256": "fac0822eb89a624257467b791d45a87393b4c20a15b3d305c9bbc4a58d7b32df",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "vertebral-body-tethering-scoliosis",
+   "title": "Vertebral Body Tethering for Scoliosis \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vertebral-body-tethering-scoliosis.pdf",
+   "sha256": "2938a7fbf49364cc3a5db4d78abbb9debe87e0ea047b4785319fec0d0d7544a1",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "video-electroencephalographic-monitoring-recording",
+   "title": "Video Electroencephalographic (vEEG) Monitoring and Recording \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/video-electroencephalographic-monitoring-recording.pdf",
+   "sha256": "bef390f747ac4d7696c0471c0cb173c0401fbeab45341da81fc73a4e83653bf4",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  },
+  {
+   "policy_id": "visual-information-processing-evaluation-orthoptic-vision-therapy",
+   "title": "Visual Information Processing Evaluation and Orthoptic and Vision Therapy \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/visual-information-processing-evaluation-orthoptic-vision-therapy.pdf",
+   "sha256": "c3ef391b7401e639b111297877719c80b0306ef9cd5bb52cc36e495a3c31fdb8",
+   "keep": false,
+   "reason": "exclusion=no; secondary=none"
+  },
+  {
+   "policy_id": "whole-exome-and-whole-genome-sequencing",
+   "title": "Whole Exome and Whole Genome Sequencing (Non-Oncology Conditions) \u2013 Commercial and Individual Exchange Medical Policy",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/whole-exome-and-whole-genome-sequencing.pdf",
+   "sha256": "a6c79669aec598ead4590700323a757ef10c30903c25a067d53fa242aca12818",
+   "keep": false,
+   "reason": "no Benefit Considerations section found"
+  }
+ ],
+ "kept_shuffled_order": [
+  "enteral-nutrition",
+  "cosmetic-and-reconstructive-procedures",
+  "ambulance-services",
+  "infertility-diagnosis-treatment",
+  "dme-equipment-orthotics-ostomy-medical-supplies-repairs-replacements"
+ ],
+ "used": []
+}

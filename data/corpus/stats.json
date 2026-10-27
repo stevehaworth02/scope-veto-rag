@@ -1,0 +1,372 @@
+{
+ "n_chunks": 457,
+ "n_provisions": 330,
+ "pilot_pairs": {
+  "pairs_file": "data/premise_pairs_verbatim.csv",
+  "rule_exception_pairs": 26,
+  "located_in_corpus": 24,
+  "share_sentence_chunk": 0,
+  "share_provision_chunk": 4,
+  "sides_spanning_several_sentence_chunks": 0,
+  "per_pair": [
+   {
+    "pair_id": "W01",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0011:25d786e6b71c"
+    ]
+   },
+   {
+    "pair_id": "W01u",
+    "status": "side not found in corpus",
+    "a_found": false,
+    "b_found": true
+   },
+   {
+    "pair_id": "W02",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0013:b1147f3d465b"
+    ]
+   },
+   {
+    "pair_id": "W03",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0016:492148b892ca",
+     "walmart_return_policy:p0036:2b10e1d02d71"
+    ]
+   },
+   {
+    "pair_id": "W03u",
+    "status": "side not found in corpus",
+    "a_found": false,
+    "b_found": true
+   },
+   {
+    "pair_id": "W04",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0035:5c48899a72a6"
+    ]
+   },
+   {
+    "pair_id": "W05",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0073:4479922da5ac"
+    ]
+   },
+   {
+    "pair_id": "W06",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0083:3069a6b55700"
+    ]
+   },
+   {
+    "pair_id": "W07",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0080:453b24b3f457"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0091:379b7ab8ebdc"
+    ]
+   },
+   {
+    "pair_id": "W08",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0039:a765779d9873"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0040:378a3b424c2f"
+    ]
+   },
+   {
+    "pair_id": "W09",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0007:640c11b85930"
+    ]
+   },
+   {
+    "pair_id": "W10",
+    "status": "located",
+    "same_provision_chunk": true,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0007:640c11b85930"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0007:640c11b85930"
+    ]
+   },
+   {
+    "pair_id": "W11",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0002:3d4791506748"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0051:603d4f8922b1"
+    ]
+   },
+   {
+    "pair_id": "WV1",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0016:492148b892ca",
+     "walmart_return_policy:p0036:2b10e1d02d71"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0013:b1147f3d465b"
+    ]
+   },
+   {
+    "pair_id": "WV2",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "walmart_return_policy:p0011:25d786e6b71c"
+    ],
+    "b_provisions": [
+     "walmart_return_policy:p0045:44a8cca6368f"
+    ]
+   },
+   {
+    "pair_id": "B01",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_help_returns:p0000:4b6041557b39"
+    ],
+    "b_provisions": [
+     "bobs_help_returns:p0001:1ee0e1e83a95"
+    ]
+   },
+   {
+    "pair_id": "B02",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_help_returns:p0000:4b6041557b39"
+    ],
+    "b_provisions": [
+     "bobs_help_warranty:p0012:7f606cb58f20"
+    ]
+   },
+   {
+    "pair_id": "B03",
+    "status": "located",
+    "same_provision_chunk": true,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_help_warranty:p0002:174d0c5b8004",
+     "bobs_terms_of_sale:p0005:174d0c5b8004"
+    ],
+    "b_provisions": [
+     "bobs_help_warranty:p0002:174d0c5b8004",
+     "bobs_terms_of_sale:p0005:174d0c5b8004"
+    ]
+   },
+   {
+    "pair_id": "B04",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_help_warranty:p0002:174d0c5b8004",
+     "bobs_terms_of_sale:p0005:174d0c5b8004"
+    ],
+    "b_provisions": [
+     "bobs_standard_warranty:p0006:8fe4a3c28e8f"
+    ]
+   },
+   {
+    "pair_id": "B06",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_terms_of_sale:p0001:32cf87dca9bc"
+    ],
+    "b_provisions": [
+     "bobs_terms_of_sale:p0002:5c3552460d73"
+    ]
+   },
+   {
+    "pair_id": "B07",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "bobs_help_warranty:p0001:9ca7bd99f002",
+     "bobs_terms_of_sale:p0004:9ca7bd99f002"
+    ],
+    "b_provisions": [
+     "bobs_help_warranty:p0006:8595c34775be"
+    ]
+   },
+   {
+    "pair_id": "U01",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "uhc_mp_004_32:p0004:0d34260ae37a",
+     "uhc_mp_004_32:p0018:1daa4edf48f9"
+    ],
+    "b_provisions": [
+     "uhc_mp_004_32:p0019:172d97819efb"
+    ]
+   },
+   {
+    "pair_id": "U02",
+    "status": "located",
+    "same_provision_chunk": true,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "uhc_mp_004_32:p0004:0d34260ae37a",
+     "uhc_mp_004_32:p0018:1daa4edf48f9"
+    ],
+    "b_provisions": [
+     "uhc_mp_004_32:p0018:1daa4edf48f9"
+    ]
+   },
+   {
+    "pair_id": "U03",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "uhc_mp_004_32:p0004:0d34260ae37a",
+     "uhc_mp_004_32:p0018:1daa4edf48f9"
+    ],
+    "b_provisions": [
+     "uhc_mp_004_32:p0019:172d97819efb"
+    ]
+   },
+   {
+    "pair_id": "U04",
+    "status": "located",
+    "same_provision_chunk": true,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "uhc_mp_004_32:p0019:172d97819efb"
+    ],
+    "b_provisions": [
+     "uhc_mp_004_32:p0019:172d97819efb"
+    ]
+   },
+   {
+    "pair_id": "U05",
+    "status": "located",
+    "same_provision_chunk": false,
+    "same_sentence_chunk": false,
+    "a_spans_sentences": false,
+    "b_spans_sentences": false,
+    "a_provisions": [
+     "uhc_mp_004_32:p0004:0d34260ae37a",
+     "uhc_mp_004_32:p0018:1daa4edf48f9"
+    ],
+    "b_provisions": [
+     "uhc_mp_004_32:p0005:366fada4f245"
+    ]
+   }
+  ]
+ }
+}

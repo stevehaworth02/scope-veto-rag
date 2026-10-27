@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-10-23T16:59:22+00:00",
+  "sources": [
+    {
+      "url": "https://corporate.walmart.com/policies#return-policy",
+      "slug": "corporate_policies_return_policy",
+      "retrieved_at_utc": "2026-10-23T16:51:05+00:00",
+      "fetch_method": "requests",
+      "files": {
+        "raw": "data/raw/corporate_policies_return_policy.html",
+        "text": "data/raw/corporate_policies_return_policy.txt"
+      },
+      "sha256_raw": "3895e766363631375cc523a00682b1122b213bb88d8ae5d3559a3ee8d3a44d2d",
+      "sha256_text": "b770adfdcd57982911e35f3cb7cb40d6d1bef1f396e1d51adb341607d11d5f7d",
+      "text_chars": 152010,
+      "note": ""
+    },
+    {
+      "url": "https://green-gateway.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
+      "slug": "green_gateway_breast_reduction_surgery",
+      "retrieved_at_utc": "2026-10-23T16:53:13+00:00",
+      "fetch_method": "requests+pypdf",
+      "files": {
+        "raw": "data/raw/green_gateway_breast_reduction_surgery.pdf",
+        "text": "data/raw/green_gateway_breast_reduction_surgery.txt"
+      },
+      "sha256_raw": "0e6a4039cbb752af9979227f7d5577e1103686a3e546305ad083282e4e72027c",
+      "sha256_text": "d4fd8bc81dd7031561fb63545c6f95ed709636ab6626817286853a4ff6402d41",
+      "text_chars": 7910,
+      "note": "listed host unavailable; same path fetched from www.uhcprovider.com",
+      "fetched_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf"
+    },
+    {
+      "url": "https://help.mybobs.com/docs/frequently-asked-questions-returns-exchanges-and-warranties",
+      "slug": "help_frequently_asked_questions_returns_exchanges_and_warranties",
+      "retrieved_at_utc": "2026-10-23T16:54:01+00:00",
+      "fetch_method": "requests",
+      "files": {
+        "raw": "data/raw/help_frequently_asked_questions_returns_exchanges_and_warranties.html",
+        "text": "data/raw/help_frequently_asked_questions_returns_exchanges_and_warranties.txt"
+      },
+      "sha256_raw": "47d8c57b7d5a9b2a05e0e0ea52163ad37c6034f88886b2e63ac925627ee46171",
+      "sha256_text": "b6acbebb6ca91ee14911397dc165abd713a7bd0b8c218a9b70475c783127cfd2",
+      "text_chars": 3137,
+      "note": ""
+    },
+    {
+      "url": "https://help.mybobs.com/docs/returns-exchanges",
+      "slug": "help_returns_exchanges",
+      "retrieved_at_utc": "2026-10-23T16:51:06+00:00",
+      "fetch_method": "requests",
+      "files": {
+        "raw": "data/raw/help_returns_exchanges.html",
+        "text": "data/raw/help_returns_exchanges.txt"
+      },
+      "sha256_raw": "64b13bf0be52e1313ff9eaf8cebcf091d116b43e78ea37531bc8fc7e3ca445c5",
+      "sha256_text": "d202d1067e826a24df160b6dc9ab211e3f36a2c837e2d877ca02469024d533d9",
+      "text_chars": 2107,
+      "note": ""
+    },
+    {
+      "url": "https://help.mybobs.com/docs/standard-warranty-coverage",
+      "slug": "help_standard_warranty_coverage",
+      "retrieved_at_utc": "2026-10-23T16:51:08+00:00",
+      "fetch_method": "requests",
+      "files": {
+        "raw": "data/raw/help_standard_warranty_coverage.html",
+        "text": "data/raw/help_standard_warranty_coverage.txt"
+      },
+      "sha256_raw": "d2a1b1b3a978361bed8865d1008484d87d5f4eceb01e244f96decf63989b229c",
+      "sha256_text": "3bd559a1a0fada502db3f3b019792ac6b42b92c062f2ffb08db10019e28612cf",
+      "text_chars": 4189,
+      "note": ""
+    },
+    {
+      "url": "https://www.mybobs.com/frequently-asked-questions",
+      "slug": "mybobs_frequently_asked_questions",
+      "retrieved_at_utc": "2026-10-23T16:51:50+00:00",
+      "fetch_method": "playwright",
+      "files": {
+        "raw": "data/raw/mybobs_frequently_asked_questions.html",
+        "text": "data/raw/mybobs_frequently_asked_questions.txt"
+      },
+      "sha256_raw": "c79317ef8a7a41aeff8e7b776bd203620f79d8be1163c90bd87c945c56483ae1",
+      "sha256_text": "036eeaabca5b1685071ba147b4b0116333562dce499f9e6bd15d4eea932efb2b",
+      "text_chars": 4852,
+      "note": "client-side rendered site; playwright used directly; provision text taken from https://www.mybobs.com/terms-of-sale (this page rendered without the provision text)",
+      "substituted_by": "https://www.mybobs.com/terms-of-sale"
+    },
+    {
+      "url": "https://www.mybobs.com/standard-warranty",
+      "slug": "mybobs_standard_warranty",
+      "retrieved_at_utc": "2026-10-23T16:51:09+00:00",
+      "fetch_method": "playwright",
+      "files": {
+        "raw": "data/raw/mybobs_standard_warranty.html",
+        "text": "data/raw/mybobs_standard_warranty.txt"
+      },
+      "sha256_raw": "efd3dbdca34611a7386c04ab9fdd48f28e088a4a55eb7e38631305c938946b4d",
+      "sha256_text": "98df5475f2f36ba3177deb1d7442854dec9e0d55817b089198556030fc5910d7",
+      "text_chars": 13503,
+      "note": "client-side rendered site; playwright used directly"
+    },
+    {
+      "url": "https://www.mybobs.com/terms-of-sale",
+      "slug": "mybobs_terms_of_sale",
+      "retrieved_at_utc": "2026-10-23T16:56:19+00:00",
+      "fetch_method": "playwright",
+      "files": {
+        "raw": "data/raw/mybobs_terms_of_sale.html",
+        "text": "data/raw/mybobs_terms_of_sale.txt"
+      },
+      "sha256_raw": "ac16cc20c7309b21f430c7ea661608aec3d57294846fe555ef7bdb0e9f25b247",
+      "sha256_text": "feeeb17006d1770fdb5caa5332ea52b0c75bfa0c5750379550f6ca3ee2828a1e",
+      "text_chars": 14092,
+      "note": "client-side rendered site; playwright used directly",
+      "substitute_for": [
+        "https://www.mybobs.com/frequently-asked-questions"
+      ]
+    }
+  ]
+}
