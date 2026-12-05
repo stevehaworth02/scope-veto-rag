@@ -19,6 +19,8 @@ eval/keys/*
 eval/validation_blind.csv
 eval/validation_*.csv
 eval/adjudication_sheet.csv
+eval/adjudication_dev.xlsx
+eval/spotcheck_*.xlsx
 eval/gold_labels.csv
 
 # Pre-registration stays untracked on purpose

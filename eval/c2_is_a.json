@@ -1,0 +1,70 @@
+{
+ "built_from": "dev sentences only (the distinct sentences of dev pairs); each relation cites a dev sentence that states it",
+ "use": "before two condition sets are compared, every broader category of each item_category value is added to its set (C2 revision 2)",
+ "is_a": {
+  "mattress": {
+   "broader": "furniture",
+   "dev_evidence": "All furniture, other than mattresses, purchased at our regular price"
+  },
+  "motion furniture": {
+   "broader": "furniture",
+   "dev_evidence": "Mattresses and motion furniture may carry additional factory guarantees."
+  },
+  "power base": {
+   "broader": "furniture",
+   "dev_evidence": "Foundations and adjustable bases cannot be refunded, returned, or exchanged."
+  },
+  "fine art": {
+   "broader": "luxury item",
+   "dev_evidence": "Luxury items are: Items of any amount that are fine art, loose gems, gemstones, collectibles (e.g., stamps), or memorabilia"
+  },
+  "gem": {
+   "broader": "luxury item",
+   "dev_evidence": "Luxury items are: Items of any amount that are fine art, loose gems, gemstones, collectibles (e.g., stamps), or memorabilia"
+  },
+  "collectible": {
+   "broader": "luxury item",
+   "dev_evidence": "Luxury items are: Items of any amount that are fine art, loose gems, gemstones, collectibles (e.g., stamps), or memorabilia"
+  },
+  "memorabilia": {
+   "broader": "luxury item",
+   "dev_evidence": "Luxury items are: Items of any amount that are fine art, loose gems, gemstones, collectibles (e.g., stamps), or memorabilia"
+  },
+  "precious metal": {
+   "broader": "luxury item",
+   "dev_evidence": "Collectibles (e.g., Coins, Stamps), Memorabilia, and Precious Metals."
+  },
+  "preowned luxury item": {
+   "broader": "luxury item",
+   "dev_evidence": "Luxury items are: Items above $300 that are new, or preowned apparel, shoes, accessories"
+  },
+  "drone": {
+   "broader": "consumer electronics",
+   "dev_evidence": "Most electronics, including but not limited to drones"
+  },
+  "pc or pc component": {
+   "broader": "consumer electronics",
+   "dev_evidence": "Most electronics, including but not limited to drones"
+  },
+  "electric bicycle": {
+   "broader": "rechargeable battery item",
+   "dev_evidence": "Items that include a rechargeable battery (e.g., tools, drills, lawn equipment, laptops, eBikes, etc.)"
+  },
+  "tech service": {
+   "broader": "service",
+   "dev_evidence": "Financial/Home/Tech Services: Return/Refund/Replacement Policy"
+  },
+  "home service": {
+   "broader": "service",
+   "dev_evidence": "Financial/Home/Tech Services: Return/Refund/Replacement Policy"
+  },
+  "financial service": {
+   "broader": "service",
+   "dev_evidence": "Financial/Home/Tech Services: Return/Refund/Replacement Policy"
+  },
+  "electric scooter or hoverboard": {
+   "broader": "consumer electronics",
+   "dev_evidence": "Most electronics, including but not limited to drones"
+  }
+ }
+}

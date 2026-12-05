@@ -10,3 +10,6 @@ transformers==5.20.2
 torch==2.8.0
 # Optional: fetch_sources.py falls back to pdfplumber only when pypdf extracts too little text.
 # pdfplumber
+# Validation (pre-registration 3.4): claude_validate.py and make_validation_sheets.py.
+anthropic==2.2.0
+openpyxl==3.1.5

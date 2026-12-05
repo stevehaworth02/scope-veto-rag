@@ -1,0 +1,24 @@
+{
+  "status": "The API route below was never run. Reference labels come from Claude via Claude Code in a fresh session (pre-registration 3.4; eval/keys/blind_validation_folder.json). Only the frozen prompt and its hash apply.",
+  "role": "reference labeler for the validation sample (pre-registration 3.4, amendment of Dec 4, 2026)",
+  "backend": "anthropic",
+  "model": "claude-opus-5-5",
+  "prompt": "eval/claude_validation_prompt.md",
+  "frozen_prompt_sha256": "fbd9e8c233d62f55beb1426a1e33d9ba790a30f3c48796a36a9d7e3d590e419e",
+  "frozen_on": "2026-12-04",
+  "built_from": {
+    "file": "eval/GUIDELINES.md",
+    "sections": "1 to 4, verbatim",
+    "sha256": "3e86be731c50d30b35405d0894aaddf26481019fc32f58b8461f06c60b9d3a56"
+  },
+  "request": {
+    "effort": "high",
+    "max_tokens": 16000,
+    "output": "JSON schema constrained (output_config.format): label, narrower_side",
+    "temperature": "not sent: claude-opus-5-5 rejects temperature, top_p and top_k, so sampling cannot be pinned; each pair is requested once and the saved response is final",
+    "thinking": "adaptive (always on for this model; cannot be disabled)",
+    "fallback_model": "none: a refusal is saved as that pair's result, never rerouted to another model"
+  },
+  "input_per_pair": "Sentence A and Sentence B from eval/validation_items.csv; nothing else",
+  "cache": "eval/cache/claude_validation/<item_id>.json, one response per pair, never re-requested"
+}
